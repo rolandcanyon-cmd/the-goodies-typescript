@@ -1,4 +1,4 @@
-# the-goodies-typescript
+# the-goodies-typescript - abandoned - fork at adrianco/the-goodies-typescript is current
 
 TypeScript client implementation of The Goodies distributed MCP knowledge graph
 
